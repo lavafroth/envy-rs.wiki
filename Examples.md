@@ -66,27 +66,8 @@ envy-rs 'C:\Windows\System32\calc.exe' --output payloads.log
 ### Using a custom environment map
 
 The contents of the environment map in `environment.yaml` will be used by
-Envy as a default. A custom environment map can be supplied through the
-`--custom-environment-map` flag.
-
-The file must be in the `yaml`. Each entry should be a **value** and it's
-children must be the **names of the environment variables** which resolve to
-this **value**. I admit this is a confusing design choice but since many
-environment variables resolve to the same value, it's more efficient to group
-them by their values instead of using simple key-value pairs.
-
-For example:
-
-```yaml
-# This is the value.
-'c:'
-    # These are the variables names that resolve to it.
-    - homedrive
-    - systemdrive
-
-```
-
-Once you have your custom environment map, use it with Envy as the following:
+Envy as a default. You can [create a custom environment map](https://github.com/lavafroth/envy-rs/wiki/Creating-a-Custom-Environment-Map) which can
+be supplied through the `-e` or the `--custom-environment-map` flag.  
 
 ```sh
 envy-rs 'C:\Windows\System32\calc.exe' --custom-environment-map your_custom_env.yaml
