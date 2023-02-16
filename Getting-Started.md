@@ -20,4 +20,4 @@ Check out all the flags using:
 envy-rs --help
 ```
 
-If RTFM isn't your thing, check out the examples.
+If [RTFM](https://en.wikipedia.org/wiki/RTFM) isn't your thing, check out the [examples](https://github.com/lavafroth/envy-rs/wiki/Examples).
