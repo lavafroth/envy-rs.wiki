@@ -1,5 +1,10 @@
 ### Obfuscating a path
 
+In this example and the ones following it, we will obfuscate
+the path to `calc.exe` on Windows. Feel free to test them out
+by prepending them with an ampersand and then pasting in a
+windows terminal.
+
 ```sh
 envy-rs 'C:\Windows\System32\calc.exe'
 ```
