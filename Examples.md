@@ -2,8 +2,7 @@
 
 In this example and the ones following it, we will obfuscate
 the path to `calc.exe` on Windows. Feel free to test them out
-by prepending them with an ampersand and then pasting in a
-windows terminal.
+by pasting them in a windows terminal following an ampersand.
 
 ```sh
 envy-rs 'C:\Windows\System32\calc.exe'
@@ -24,9 +23,8 @@ envy-rs 'C:\Windows\System32\calc.exe'
 
 By default, the target length for the globbing disabled, meaning
 all possible payloads will be displayed. When a target length is
-set to `n`, only payloads that are at most `n` characters will
-be displayed. 
-
+set using the `--target-length` or `-n` flag to some `n`, only
+payloads that are at most `n` characters will be displayed. 
 
 ```sh
 envy-rs 'C:\Windows\System32\calc.exe' --target-length 30
@@ -65,11 +63,10 @@ envy-rs 'C:\Windows\System32\calc.exe' --output payloads.log
 
 ### Using a custom environment map
 
-The contents of the environment map in `environment.yaml` will be used by
-Envy as a default. You can [create a custom environment map](https://github.com/lavafroth/envy-rs/wiki/Custom-Environment-Map) which can
-be supplied through the `-e` or the `--environment-map` flag.  
+Envy will default to using its builtin map of environment variables and identifiers.
+You can [create a custom environment map](https://github.com/lavafroth/envy-rs/wiki/Custom-Environment-Map) which can
+be supplied through the `-e` or the `--environment-map` flag. 
 
 ```sh
-envy-rs 'C:\Windows\System32\calc.exe' \
-        --environment-map your_custom_env.yaml
+envy-rs 'C:\Windows\System32\calc.exe' --environment-map your_custom_env.yaml
 ```
