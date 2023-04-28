@@ -1,5 +1,7 @@
 A Rust tool to generate obfuscated Windows PowerShell payloads that resolve to paths by globbing environment variables.
 
+This tool heavily automates what is described by @JohnHammond in his video [_How Hackers Hide_](https://www.youtube.com/watch?v=WJlqQYyzGi8).
+
 ### Getting Started
 
 To get started, jump [here](https://github.com/lavafroth/envy-rs/wiki/Getting-Started).
