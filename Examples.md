@@ -67,8 +67,9 @@ envy-rs 'C:\Windows\System32\calc.exe' --output payloads.log
 
 The contents of the environment map in `environment.yaml` will be used by
 Envy as a default. You can [create a custom environment map](https://github.com/lavafroth/envy-rs/wiki/Custom-Environment-Map) which can
-be supplied through the `-e` or the `--custom-environment-map` flag.  
+be supplied through the `-e` or the `--environment-map` flag.  
 
 ```sh
-envy-rs 'C:\Windows\System32\calc.exe' --custom-environment-map your_custom_env.yaml
+envy-rs 'C:\Windows\System32\calc.exe' \
+        --environment-map your_custom_env.yaml
 ```
