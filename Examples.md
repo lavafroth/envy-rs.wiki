@@ -41,7 +41,7 @@ envy-rs 'C:\Windows\System32\calc.exe' --target-length 30
 
 ### Using a custom number of threads
 
-Envy will use 4 threads as a default but this can be modified using
+`envy-rs` will use 4 threads as a default but this can be modified using
 the `-t` or the `--threads` flag. Unlike the golang version, this uses
 1:1 thread mapping instead of coroutines.
 
@@ -53,7 +53,7 @@ We get the same output, just faster 😉.
 
 ### Output generated payloads to a file
 
-Envy will default to standard output for writing the generated payloads
+`envy-rs` will default to standard output for writing the generated payloads
 but we can ask it to output to a file by passing a filename to the `-o` or
 the `--output` flag.
 
