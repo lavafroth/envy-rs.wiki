@@ -1,5 +1,11 @@
 ### Installation
 
+#### Binaries
+
+The easiest way to install `envy-rs` is to download the [latest binary release](https://github.com/lavafroth/envy-rs/releases/latest) for your operating system.
+
+#### From source
+
 First make sure you have [rustup](https://rustup.rs/) installed.
 
 Run the following to install `envy-rs`:
