@@ -41,12 +41,11 @@ envy-rs 'C:\Windows\System32\calc.exe' --target-length 30
 
 ### Using a custom number of threads
 
-`envy-rs` will use 4 threads as a default but this can be modified using
-the `-t` or the `--threads` flag. Unlike the golang version, this uses
-1:1 thread mapping instead of coroutines.
+`envy-rs` will default to 4 workers in parallel to generate the globs but this
+can be modified using the `-w` or the `--workers` flag.
 
 ```sh
-envy-rs 'C:\Windows\System32\calc.exe' --threads 6
+envy-rs 'C:\Windows\System32\calc.exe' --workers 6
 ```
 
 We get the same output, just faster 😉.
@@ -58,7 +57,7 @@ but we can ask it to output to a file by passing a filename to the `-o` or
 the `--output` flag.
 
 ```sh
-envy-rs 'C:\Windows\System32\calc.exe' --output payloads.log
+envy-rs 'C:\Windows\System32\calc.exe' --output payloads.ps1
 ```
 
 ### Using a custom environment map
